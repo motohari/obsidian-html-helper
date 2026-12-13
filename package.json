@@ -1,7 +1,7 @@
 {
-	"name": "obsidian-sample-plugin",
+	"name": "obsidian-html-helper",
 	"version": "1.0.0",
-	"description": "This is a sample plugin for Obsidian (https://obsidian.md)",
+	"description": "Write HTML faster with Emmet abbreviations, auto-closing tags, quote pairing, and inline CSS autocomplete.",
 	"main": "main.js",
 	"type": "module",
 	"scripts": {
@@ -13,6 +13,9 @@
 	"keywords": [],
 	"license": "0BSD",
 	"devDependencies": {
+		"@codemirror/autocomplete": "6.20.4",
+		"@codemirror/state": "^6.7.6",
+		"@codemirror/view": "^6.43.13",
 		"@eslint/js": "^9.39.4",
 		"@types/node": "^22.15.17",
 		"esbuild": "0.25.5",
@@ -23,5 +26,8 @@
 		"obsidian": "latest",
 		"typescript": "^5.8.3",
 		"typescript-eslint": "^8.59.1"
+	},
+	"dependencies": {
+		"emmet": "^2.4.11"
 	}
 }

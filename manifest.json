@@ -1,11 +1,10 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "obsidian-html-helper",
+	"name": "HTML Helper",
 	"version": "1.0.0",
 	"minAppVersion": "1.0.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"description": "Write HTML faster with Emmet abbreviations, auto-closing tags, quote pairing, and inline CSS autocomplete.",
+	"author": "motohari",
+	"authorUrl": "https://github.com/motohari",
 	"isDesktopOnly": false
 }
