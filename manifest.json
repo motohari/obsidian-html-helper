@@ -6,5 +6,5 @@
 	"description": "Write HTML faster with Emmet abbreviations, auto-closing tags, quote pairing, and inline CSS autocomplete.",
 	"author": "motohari",
 	"authorUrl": "https://github.com/motohari",
-	"isDesktopOnly": false
+	"isDesktopOnly": true
 }
