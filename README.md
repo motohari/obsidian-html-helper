@@ -11,11 +11,11 @@ HTML Helper brings a fast, code-editor-like HTML editing experience to Obsidian'
 
 ## Installation
 
-### From Obsidian Community Plugins (Once Approved)
-1. Open **Settings** > **Community plugins**.
-2. Disable **Restricted mode** if necessary.
-3. Click **Browse** and search for **HTML Helper**.
-4. Click **Install**, then **Enable**.
+### Using BRAT (Recommended)
+1. Install the **BRAT** plugin from Obsidian's Community Plugins and enable it.
+2. Open **Settings** > **BRAT** and click **Add Beta plugin**.
+3. Enter this repository's URL (`https://github.com/motohari/obsidian-html-helper`) and click **Add Plugin**.
+4. Go to **Settings** > **Community plugins** and enable **HTML Helper**.
 
 ### Manual Installation
 1. Download `main.js` and `manifest.json` from the latest [Releases](https://github.com) page.
@@ -33,4 +33,4 @@ Run `npm run build` to create the production bundle (`main.js`).
 
 ## Credits & License
 
-This plugin is licensed under the MIT License. It uses [Emmet](https://github.com) (MIT License) for abbreviation expansion.
+This plugin is licensed under the MIT License. It uses [Emmet](https://emmet.io) (MIT License) for abbreviation expansion.
